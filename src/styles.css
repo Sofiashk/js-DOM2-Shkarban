@@ -19,8 +19,17 @@ button {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 15px;
+  gap: 10px; /* відстань між картинками */
 }
+
+.gallery img {
+  width: 30%; /* кожна картинка займає 30% ширини ряду */
+  max-width: 350px; /* не більше 350px */
+  height: auto; /* висота підлаштовується */
+  object-fit: cover;
+  border-radius: 5px;
+}
+
 .card img {
   width: 300px;
   height: 200px;
